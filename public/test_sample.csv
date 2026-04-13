@@ -1,0 +1,11 @@
+﻿id,name,email,price,price,date,notes
+1,Alice,alice@example.com,100,200,2023-01-15,test
+2,Bob,bob@test.org,150,250,2023-03-20,hello
+3,Carol,carol@mail.net,200,300,2023-06-01,world
+4,Dave,dave@example.com,75,125,2023-08-10,
+5,Eve,,225,350,2023-09-30,ok
+6,Frank,frank@test.com,180,280,2024-01-01,
+7,Grace,grace@mail.org,90,190,2024-02-14,hi
+8,,henry@example.com,110,210,2024-03-01,note
+9,Iris,iris@test.net,160,260,2024-04-20,
+10,Jack,jack@org.com,130,230,2024-05-05,last
